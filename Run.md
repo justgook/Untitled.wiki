@@ -1,0 +1,1 @@
+find app/ -type f | entr -r -c stack build --fast --exec chat-exe
